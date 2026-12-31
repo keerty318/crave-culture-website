@@ -1,43 +1,44 @@
+# **Crave Culture – Café Website**
 
-# Crave Culture
+A modern, responsive café website concept designed to showcase creative frontend development, digital branding, and an engaging customer experience.
 
-### Café Website Concept
+## **Overview**
 
-A modern and responsive website concept designed for Crave Culture, focusing on creative digital branding, visual storytelling, and an engaging user experience.
+Crave Culture is a self-initiated frontend development project that explores how a visually appealing website can strengthen a local café's digital presence and improve customer engagement.
 
-The project explores how a professional website can enhance the online presence of a café and help customers discover its offerings.
+## **Features**
 
-## Features
+- Modern, café-inspired user interface
+- Responsive and mobile-friendly design
+- Creative visual branding
+- Interactive frontend elements
+- Smooth and user-friendly navigation
+- Cross-device compatibility
 
-- Modern and visually appealing interface
-- Responsive website design
-- Café-inspired visual branding
-- User-friendly navigation
-- Mobile-friendly layout
+## **Tech Stack**
 
-## Project Objectives
+- **HTML5** – Website structure
+- **CSS3** – Styling and responsive layouts
+- **JavaScript** – Interactivity and dynamic elements
 
-- Create an attractive digital presence for a local business.
-- Showcase creative frontend development skills.
-- Deliver a smooth and engaging browsing experience.
-- Explore modern website design for the food and hospitality industry.
+## **Getting Started**
 
-## Tech Stack
+1. Clone the repository.
+2. Open `index.html` in a web browser.
+3. Explore the website.
 
-- HTML
-- CSS
-- JavaScript
+No additional dependencies or installations are required.
 
-## Project Category
+## **Project Type**
 
-Self-Initiated Website Design Concept
+Self-Initiated Frontend Development Project
 
-## Developed By
+## **Developer**
 
-**Keertana | PAKSH Consulting**
+**Keertana – PAKSH Consulting**
 
 *From Imagination to Elevation. Every Idea Deserves Wings.*
 
-## Disclaimer
+## **Disclaimer**
 
-This is an independent website concept created for portfolio and demonstration purposes. It is not an officially commissioned or affiliated website.
+This project is an independent website concept developed for portfolio and demonstration purposes. It is not officially commissioned by or affiliated with Crave Culture.
