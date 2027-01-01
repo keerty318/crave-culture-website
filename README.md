@@ -6,9 +6,8 @@ A modern, responsive café website concept designed to showcase creative fronten
 
 🔗 https://crave-culture-nine.vercel.app/
 
-## 🌐 Live Website
-
-🔗 [Watch Crave Culture Demo](https://drive.google.com/file/d/1EhDG669PLvtkzLW4i6zjiJ5hEa3OiBTg/view?usp=sharing)
+🎥 Project Demonstration
+[Watch Crave Culture Demo](https://drive.google.com/file/d/1EhDG669PLvtkzLW4i6zjiJ5hEa3OiBTg/view?usp=sharing)
 
 ## **Overview**
 
