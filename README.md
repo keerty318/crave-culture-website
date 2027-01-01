@@ -2,6 +2,14 @@
 
 A modern, responsive café website concept designed to showcase creative frontend development, digital branding, and an engaging customer experience.
 
+## 🌐 Live Demo
+
+🔗 https://crave-culture-nine.vercel.app/
+
+## 🌐 Live Website
+
+🔗 [Watch Crave Culture Demo](https://drive.google.com/file/d/1EhDG669PLvtkzLW4i6zjiJ5hEa3OiBTg/view?usp=sharing)
+
 ## **Overview**
 
 Crave Culture is a self-initiated frontend development project that explores how a visually appealing website can strengthen a local café's digital presence and improve customer engagement.
